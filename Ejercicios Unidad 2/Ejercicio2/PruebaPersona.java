@@ -1,0 +1,10 @@
+public class PruebaPersona {
+   
+  public static void main (String args[]) {
+ 
+    Persona miPersona = new Persona();
+  
+    miPersona.calcularEdad();
+
+  } 
+}
